@@ -7,9 +7,9 @@
        alt="Muhammad Salah Ud Din - Android Developer" 
        style="width:100%; height:100%;"></div>
   
-### 👨‍💻 Android Developer | 3+ Years Experience | Kotlin/Java Lover | Clean Code Advocate
+### 👨‍💻 Android Developer | 4 Years Experience | Kotlin/Java Lover | Clean Code Advocate
 
-With 3 years of hands-on experience in Android development, I specialize in building high-performance, feature-rich applications that deliver seamless and engaging user experiences.
+With 4 years of hands-on experience in Android development, I specialize in building high-performance, feature-rich applications that deliver seamless and engaging user experiences.
 Crafting Android apps from the ground up, I focus on creating scalable, performance-optimized solutions using modern Android technologies. I enjoy turning complex challenges into intuitive and reliable mobile experiences.I take pride in writing clean, maintainable, and testable code and strongly believe in software craftsmanship. Whether it’s developing new features, optimizing existing flows, or debugging complex issues, I approach every task with a problem-solving mindset and strong attention to detail. I actively stay updated with the latest trends in Android development, continuously adopting tools and practices that enhance app performance and developer productivity.
 
 ### 👨‍💻 About Me
