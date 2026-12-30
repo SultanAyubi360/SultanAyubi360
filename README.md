@@ -104,7 +104,7 @@ Crafting Android apps from the ground up, I focus on creating scalable, performa
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/muhammad-salah-ud-din-1035343b2/) 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61594218170004) 
 [![WhatsApp Business](https://img.shields.io/badge/whatsapp%20Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.link/zae893) 
-[![Instagram](https://img.shields.io/badge/instagram-c13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/msalahuddin.360?igsi=cWNjZjhqNmZka2I4) 
+[![Instagram](https://img.shields.io/badge/instagram-c13584?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salahuddin.360?dmpr=dW9vZTg2M3Q4NWlq) 
 [![WhatsApp](https://img.shields.io/badge/whatsapp-075E54?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.link/r27vey) 
 [![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/sultanAyubi360)
 
